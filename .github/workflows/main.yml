@@ -43,7 +43,7 @@ jobs:
           pip install --upgrade platformio
 
       - name: Check Code Formatting
-        uses: DoozyX/clang-format-lint-action@v0.17
+        uses: DoozyX/clang-format-lint-action@v0.20
         with:
           source: 'src include'
           extensions: 'h,cpp'
